@@ -11,6 +11,8 @@
   links:
     - label: "Project"
       url: "https://shunyuanzheng.github.io/UniFoS"
+    - label: "Paper"
+      url: "https://arxiv.org/abs/2611.37087"
 
 - year: 2026
   title: "G<sup>2</sup>S<sup>2</sup>-IR: Glocal Gaussian Splatting with Surface Awareness for Inverse Rendering"
