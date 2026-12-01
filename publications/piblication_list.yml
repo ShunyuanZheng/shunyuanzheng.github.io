@@ -1,6 +1,19 @@
 # Research publications in the original homepage order.
 # HTML is retained in titles, authors, and venues for academic notation.
 
+- year: 2027
+  title: "RfM: Zero-Shot Rigging from Video Diffusion Models"
+  authors: "Shuohan Tao, <b>Shunyuan Zheng</b>, Boyao Zhou"
+  venue: "AAAI Conference on Artificial Intelligence (<b>AAAI</b>), 2027"
+  image: "/images/paper_thumbnail/RfM.gif"
+  image_width: 464
+  image_height: 256
+  links:
+    - label: "Project"
+      url: "https://shuohantao.github.io/rfm-project"
+    - label: "Paper"
+      url: "https://shuohantao.github.io/rfm-project/assets/rfm-paper.pdf"
+
 - year: 2026
   title: "UniFoS: Unifying 3D Foundation Priors with Stereo Geometry for Real-Time Human Gaussian Splatting"
   authors: "<b>Shunyuan Zheng</b>, Boyao Zhou, Chenyang Wang, Kunyi Xie, Jiajun Zhang, Boning Liu, Xin Sun"
