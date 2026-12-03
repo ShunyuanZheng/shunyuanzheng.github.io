@@ -30,7 +30,7 @@
 - year: 2026
   title: "LUMA4D: Generative Prior-Guided Relightable Volumetric Performance Reconstruction with Disentangled Motion-Appearance Gaussians"
   authors: "Yipengjing Sun, Huan Wang, Chenyang Wang, <b>Shunyuan Zheng</b>, Boyao Zhou, Yebin Liu, Shengping Zhang"
-  venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence (<b>T-PAMI</b>), 2025"
+  venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence (<b>T-PAMI</b>), 2026"
   image: "/images/paper_thumbnail/Luma4D.gif"
   image_width: 640
   image_height: 360
